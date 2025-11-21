@@ -1,0 +1,33 @@
+{
+    "demo.txt": {
+        "block_ids": [
+            "demo.txt_block0",
+            "demo.txt_block1",
+            "demo.txt_block2"
+        ],
+        "version": 2,
+        "replicas": {
+            "demo.txt_block0": [
+                "Node-1",
+                "Node-2",
+                "Node-4"
+            ],
+            "demo.txt_block1": [
+                "Node-1",
+                "Node-3",
+                "Node-2"
+            ],
+            "demo.txt_block2": [
+                "Node-2",
+                "Node-3",
+                "Node-1"
+            ]
+        },
+        "timestamp": "2025-08-12T19:00:24.386190",
+        "checksums": {
+            "demo.txt_block0": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+            "demo.txt_block1": "cb8a5ee6dc05700754a2fcab3f6a3781740c7954c27553ef133ee14751ba083e",
+            "demo.txt_block2": "2efa0fd50878eddd5a19286205a962ed292ae335ea43d86847008a86a95d030b"
+        }
+    }
+}

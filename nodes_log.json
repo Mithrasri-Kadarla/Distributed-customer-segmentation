@@ -1,0 +1,40 @@
+{
+    "Node-1": {
+        "blocks": [
+            "demo.txt_block0",
+            "demo.txt_block1",
+            "demo.txt_block2"
+        ],
+        "active": true
+    },
+    "Node-2": {
+        "blocks": [
+            "demo.txt_block1",
+            "demo.txt_block2",
+            "demo.txt_block0",
+            "demo.txt_block1",
+            "demo.txt_block2"
+        ],
+        "active": true
+    },
+    "Node-3": {
+        "blocks": [
+            "demo.txt_block0",
+            "demo.txt_block1",
+            "demo.txt_block2"
+        ],
+        "active": false
+    },
+    "Node-4": {
+        "blocks": [
+            "demo.txt_block1",
+            "demo.txt_block2",
+            "demo.txt_block0"
+        ],
+        "active": true
+    },
+    "Node-5": {
+        "blocks": [],
+        "active": true
+    }
+}
